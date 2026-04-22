@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git remote:*)",
+      "Bash(git push:*)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(ssh-keygen:*)",
+      "Bash(gh ssh-key:*)",
+      "Bash(git checkout:*)",
+      "Bash(echo \"这是功能A\")"
+    ]
+  }
+}
